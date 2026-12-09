@@ -1,0 +1,1 @@
+"# Police-System-Spring-Boot-"  initgit add .git commit -m "Initial commit"git branch -M maingit remote add origin https://github.com/Hasidu0023/Police-System-Spring-Boot-.gitgit push -u origin main
